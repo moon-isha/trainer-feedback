@@ -1,0 +1,5 @@
+com\codersarcade\trainer_feedback\model\Feedback.class
+com\codersarcade\trainer_feedback\TrainerFeedbackApplication.class
+com\codersarcade\trainer_feedback\controller\FeedbackController.class
+com\codersarcade\trainer_feedback\dao\FeedbackDao$FeedbackRowMapper.class
+com\codersarcade\trainer_feedback\dao\FeedbackDao.class

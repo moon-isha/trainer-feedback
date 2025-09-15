@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Feedback Submitted</title>
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="container">
+  <h2>Thank you for your feedback!</h2>
+
+  <div style="text-align: left; margin-top: 20px;">
+    <p><strong>Trainer Name:</strong> <span th:text="${feedback.trainerName}"></span></p>
+    <p><strong>Submitted By:</strong> <span th:text="${feedback.submittedBy}"></span></p>
+    <p><strong>Topics Covered:</strong> <span th:text="${feedback.topics}"></span></p>
+    <p><strong>Concepts:</strong> <span th:text="${feedback.concepts}"></span></p>
+    <p><strong>Interaction:</strong> <span th:text="${feedback.interaction}"></span></p>
+    <p><strong>Delivery:</strong> <span th:text="${feedback.delivery}"></span></p>
+    <p><strong>Overall Rating:</strong> <span th:text="${feedback.overallRating}"></span></p>
+  </div>
+
+  <br>
+  <a href="/" style="text-decoration: none; color: #4a148c;">Back to Home</a>
+</div>
+</body>
+</html>
+
